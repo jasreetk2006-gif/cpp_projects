@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build c++",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "Grade_Calculator.cpp",
+        "-o",
+        "grade_calc"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
